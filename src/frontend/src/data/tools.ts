@@ -126,6 +126,38 @@ export const tools: Tool[] = [
     url: "https://otter.ai",
     type: "students",
   },
+  {
+    id: "caffeine-ai",
+    name: "Caffeine AI",
+    emoji: "☕",
+    rating: 4.8,
+    category: "AI App Builder",
+    description:
+      "Caffeine AI lets anyone build and deploy full-stack web apps on the Internet Computer using simple chat — no coding experience needed. Perfect for students building projects.",
+    features: [
+      "Build apps with just a chat prompt",
+      "Instant deployment on the Internet Computer",
+      "Full-stack React + Motoko backend",
+    ],
+    url: "https://caffeine.ai",
+    type: "students",
+  },
+  {
+    id: "blackbox-ai",
+    name: "Blackbox AI",
+    emoji: "🖤",
+    rating: 4.6,
+    category: "AI Coding Assistant",
+    description:
+      "Blackbox AI is a powerful coding assistant that helps students write, understand, and debug code faster. It supports 20+ languages and integrates directly into your editor.",
+    features: [
+      "AI code generation & autocomplete",
+      "Code search from 500M+ snippets",
+      "Supports 20+ programming languages",
+    ],
+    url: "https://blackbox.ai",
+    type: "students",
+  },
 
   // ─── Gamers ─────────────────────────────────────────────────────────────────
   {
@@ -238,6 +270,38 @@ export const tools: Tool[] = [
       "DLC bundle comparisons",
     ],
     url: "https://gg.deals",
+    type: "gamers",
+  },
+  {
+    id: "caffeine-ai-gamers",
+    name: "Caffeine AI",
+    emoji: "☕",
+    rating: 4.8,
+    category: "AI App Builder",
+    description:
+      "Caffeine AI lets gamers build and launch their own web apps, fan sites, and tools on the Internet Computer with just a chat prompt — no coding needed.",
+    features: [
+      "Build gaming tools & fan sites fast",
+      "Instant deployment on the Internet Computer",
+      "No coding experience required",
+    ],
+    url: "https://caffeine.ai",
+    type: "gamers",
+  },
+  {
+    id: "blackbox-ai-gamers",
+    name: "Blackbox AI",
+    emoji: "🖤",
+    rating: 4.6,
+    category: "AI Coding Assistant",
+    description:
+      "Blackbox AI helps gamers who code build mods, scripts, and tools faster. It generates, explains, and debugs code across 20+ languages with AI precision.",
+    features: [
+      "AI code generation for mods & scripts",
+      "Code search from 500M+ snippets",
+      "Supports 20+ programming languages",
+    ],
+    url: "https://blackbox.ai",
     type: "gamers",
   },
 ];
